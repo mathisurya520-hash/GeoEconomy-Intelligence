@@ -1,82 +1,135 @@
-# GeoEconomy Intelligence
+# 🌍 GeoEconomy Intelligence
+### Russia–Ukraine Conflict: Global Economic Impact Analysis
 
-An interactive Streamlit case study of macroeconomic, trade, and energy-market
-indicators around the Russia-Ukraine conflict.
+GeoEconomy Intelligence is an interactive data analytics project that explores global economic trends and the economic impact surrounding the Russia–Ukraine conflict.
 
-## Run the application on Windows
+The project combines a **Streamlit web application** and a **Power BI interactive dashboard** to analyze GDP, inflation, unemployment, international trade, and Brent crude oil prices across selected countries.
 
-1. Open PowerShell in the project folder:
+---
 
-   ```powershell
-   cd "C:\Users\Bomathi\OneDrive\Desktop\War_global"
-   ```
+## 🎯 Project Objectives
 
-2. If this is a fresh setup, create and activate a virtual environment:
+- Analyze economic trends across selected countries.
+- Explore economic indicators before and after the Russia–Ukraine conflict.
+- Examine changes in global oil and energy prices.
+- Compare international imports, exports, and trade balances.
+- Build experimental forecasting models using Machine Learning.
+- Present insights through interactive dashboards and visualizations.
 
-   ```powershell
-   py -m venv .venv
-   .\.venv\Scripts\Activate.ps1
-   ```
+---
 
-   If PowerShell blocks activation, run the interpreter and Streamlit directly
-   using `.\.venv\Scripts\python.exe` and
-   `.\.venv\Scripts\streamlit.exe`.
+## 🛠️ Technologies Used
 
-3. Install the packages listed in `requirements.txt`:
+| Category | Technologies |
+|---|---|
+| Programming | Python |
+| Data Analysis | Pandas, NumPy |
+| Visualization | Plotly |
+| Machine Learning | Scikit-learn |
+| Web Application | Streamlit |
+| Dashboard | Microsoft Power BI |
+| Data Sources | World Bank API, FRED |
+| Version Control | Git, GitHub |
 
-   ```powershell
-   python -m pip install -r requirements.txt
-   ```
+---
 
-4. Start the website:
+## 🌐 Streamlit Web Application
 
-   ```powershell
-   python -m streamlit run app.py
-   ```
+The interactive website contains seven sections:
 
-5. Open the local URL printed by Streamlit, usually
-   `http://localhost:8501`.
+1. **Overview** – Global economic indicators, country comparisons, and dataset preview.
+2. **War & Conflict Analysis** – Conflict timeline and economic indicator comparisons for selected countries.
+3. **Energy & Oil Analysis** – Daily, monthly, and yearly Brent crude oil price trends.
+4. **Global Inflation** – Inflation trends and country-wise comparisons.
+5. **International Trade** – Imports, exports, trade balance, and trade position analysis.
+6. **Economic Forecasting** – Experimental Linear Regression and Random Forest forecasts with chronological validation.
+7. **About Project** – Project objectives, methodology, sources, and limitations.
 
-## Where to change the website
+### Run the Streamlit Application
 
-The complete Streamlit application is in the root [app.py](./app.py). Its
-sidebar contains all seven pages:
+**1. Clone the repository**
 
-1. **Overview** - country indicator comparisons and a downloadable data preview.
-2. **War & Conflict Analysis** - sourced timeline and descriptive economic,
-   trade, and energy context.
-3. **Energy & Oil Analysis** - date filter, daily Brent prices, monthly/yearly
-   means, KPI cards, and CSV export.
-4. **Global Inflation** - indicator cards, country comparisons, and data table.
-5. **International Trade** - World Bank imports/exports, calculated trade
-   balance, country/year filters, surplus/deficit charts, and CSV export.
-6. **Economic Forecasting** - chronological holdout evaluation for Linear
-   Regression and Random Forest, for GDP, inflation, unemployment, or Brent oil.
-7. **About Project** - objectives, research questions, sources, methods,
-   limitations, and future work.
+```bash
+git clone https://github.com/mathisurya520-hash/GeoEconomy-Intelligence.git
+```
 
-To edit a page, open `app.py` and find its `elif page == "..."` block. The
-dashboard uses the existing `data` folder and keeps the existing data-loading
-scripts in `src`; no second copy of the app code is needed.
+**2. Navigate to the project folder**
 
-## Data and dependencies
+```bash
+cd GeoEconomy-Intelligence
+```
 
-- `data/world_bank_economic_data.csv` contains the local country-level GDP,
-  inflation, and unemployment observations.
-- `data/brent_oil_prices.csv` contains daily Brent spot-price observations.
-- Trade observations are retrieved from the public World Bank Indicators API
-  when the trade or conflict page is opened. Results are cached for one day.
-  An internet connection is needed for the first fetch; the app displays an
-  error if the service cannot be reached rather than fabricating trade data.
-- Sources are linked in the relevant pages: World Bank WDI, FRED
-  (DCOILBRENTEU), the United Nations, the EU Council, and the IEA.
-- Dependencies are listed in `requirements.txt`. MySQL is not currently
-  connected to the Streamlit app.
+**3. Create a virtual environment**
 
-## Reading the forecasts responsibly
+```bash
+python -m venv .venv
+```
 
-The annual macroeconomic dataset has very few observations. Forecasts are
-experimental extrapolations, and model metrics on a short holdout are not
-evidence of reliable future performance. Oil forecast dates approximate
-business days and do not account for market holidays. The conflict page shows
-descriptive changes, not causal estimates of the conflict's effect.
+**4. Activate the environment (Windows)**
+
+```bash
+.venv\Scripts\activate
+```
+
+**5. Install dependencies**
+
+```bash
+pip install -r requirements.txt
+```
+
+**6. Run the application**
+
+```bash
+streamlit run app.py
+```
+
+The application will open at:
+
+`http://localhost:8501`
+
+---
+
+## 📊 Power BI Dashboard
+
+The project also includes an interactive Power BI report with six analytical pages:
+
+1. **Global Economic Overview** – GDP, inflation, unemployment, and oil price indicators.
+2. **Russia–Ukraine War Impact Analysis** – Economic comparisons between Russia and Ukraine.
+3. **Oil & Energy Price Trends** – Historical Brent oil price analysis.
+4. **Inflation Comparison** – Country-wise inflation trends and rankings.
+5. **International Trade Analysis** – Imports, exports, trade balance, and trade volume.
+6. **Country-wise Economic Comparison** – Comparative economic performance across selected countries.
+
+**Power BI Report File:** `war_global.pbix`
+
+Open the PBIX file using Microsoft Power BI Desktop to explore the interactive report.
+
+---
+
+## 📁 Project Structure
+
+```text
+GeoEconomy-Intelligence/
+│
+├── app.py
+├── requirements.txt
+├── README.md
+├── .gitignore
+├── war_global.pbix
+│
+├── data/
+│   ├── world_bank_economic_data.csv
+│   └── brent_oil_prices.csv
+│
+└── src/
+    ├── data_analysis.py
+    ├── data_loader.py
+    └── oil_data_loader.py
+```
+
+---
+
+## 📚 Data Sources
+
+- **World Bank – World Development Indicators:** GDP, inflation, unemployment, imports, and exports.
+  https
