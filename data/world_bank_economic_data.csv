@@ -1,0 +1,109 @@
+country_code,country,year,indicator,value
+DEU,Germany,2020,GDP,3941398957073.94
+DEU,Germany,2020,Inflation,0.144877925813981
+DEU,Germany,2020,Unemployment,3.881
+DEU,Germany,2021,GDP,4355251953410.78
+DEU,Germany,2021,Inflation,3.06666666666673
+DEU,Germany,2021,Unemployment,3.594
+DEU,Germany,2022,GDP,4201021706478.62
+DEU,Germany,2022,Inflation,6.87257438551096
+DEU,Germany,2022,Unemployment,3.137
+DEU,Germany,2023,GDP,4562207532490.28
+DEU,Germany,2023,Inflation,5.94643667725823
+DEU,Germany,2023,Unemployment,3.071
+DEU,Germany,2024,GDP,4685592577804.69
+DEU,Germany,2024,Inflation,2.2564981433876
+DEU,Germany,2024,Unemployment,3.4
+DEU,Germany,2025,GDP,5050922925047.05
+DEU,Germany,2025,Inflation,2.17178770949721
+DEU,Germany,2025,Unemployment,3.711
+IND,India,2020,GDP,2674851578587.27
+IND,India,2020,Inflation,6.62343677628529
+IND,India,2020,Unemployment,7.859
+IND,India,2021,GDP,3167270623260.47
+IND,India,2021,Inflation,5.13140747176363
+IND,India,2021,Unemployment,6.38
+IND,India,2022,GDP,3249938492013.47
+IND,India,2022,Inflation,6.69903414079857
+IND,India,2022,Unemployment,4.822
+IND,India,2023,GDP,3500906030644.76
+IND,India,2023,Inflation,5.64914318907925
+IND,India,2023,Unemployment,4.172
+IND,India,2024,GDP,3760813470500.86
+IND,India,2024,Inflation,4.9530355097366
+IND,India,2024,Unemployment,4.173
+IND,India,2025,GDP,3956067115771.63
+IND,India,2025,Inflation,2.39884954182294
+IND,India,2025,Unemployment,4.219
+POL,Poland,2020,GDP,605914237903.742
+POL,Poland,2020,Inflation,3.37446972618589
+POL,Poland,2020,Unemployment,3.155
+POL,Poland,2021,GDP,689170230665.35
+POL,Poland,2021,Inflation,5.05502704719272
+POL,Poland,2021,Unemployment,3.268
+POL,Poland,2022,GDP,695607470875.276
+POL,Poland,2022,Inflation,14.4294507575757
+POL,Poland,2022,Unemployment,2.811
+POL,Poland,2023,GDP,812451193396.143
+POL,Poland,2023,Inflation,11.5289127961104
+POL,Poland,2023,Unemployment,2.743
+POL,Poland,2024,GDP,917767106146.761
+POL,Poland,2024,Inflation,3.79060897630196
+POL,Poland,2024,Unemployment,2.807
+POL,Poland,2025,GDP,1035491784197.44
+POL,Poland,2025,Inflation,3.81419531520146
+POL,Poland,2025,Unemployment,2.976
+RUS,Russian Federation,2020,GDP,1493075894362.14
+RUS,Russian Federation,2020,Inflation,3.38219796948067
+RUS,Russian Federation,2020,Unemployment,5.62
+RUS,Russian Federation,2021,GDP,1829186719575.1
+RUS,Russian Federation,2021,Inflation,6.69445891957612
+RUS,Russian Federation,2021,Unemployment,4.749
+RUS,Russian Federation,2022,GDP,2292495097681.47
+RUS,Russian Federation,2022,Inflation,13.7436797398231
+RUS,Russian Federation,2022,Unemployment,3.867
+RUS,Russian Federation,2023,GDP,2046284838151.09
+RUS,Russian Federation,2023,Inflation,5.86571931748967
+RUS,Russian Federation,2023,Unemployment,3.076
+RUS,Russian Federation,2024,GDP,2186462268813.08
+RUS,Russian Federation,2024,Inflation,8.43486410496723
+RUS,Russian Federation,2024,Unemployment,2.43
+RUS,Russian Federation,2025,GDP,2561310169358.74
+RUS,Russian Federation,2025,Inflation,8.71986939402666
+RUS,Russian Federation,2025,Unemployment,2.133
+UKR,Ukraine,2020,GDP,156617722013.342
+UKR,Ukraine,2020,Inflation,2.73249209419427
+UKR,Ukraine,2020,Unemployment,9.475
+UKR,Ukraine,2021,GDP,199765859570.935
+UKR,Ukraine,2021,Inflation,9.36313917695223
+UKR,Ukraine,2021,Unemployment,9.834
+UKR,Ukraine,2022,GDP,161989520721.19
+UKR,Ukraine,2022,Inflation,20.1836366617478
+UKR,Ukraine,2022,Unemployment,
+UKR,Ukraine,2023,GDP,181221517868.744
+UKR,Ukraine,2023,Inflation,12.8490222828558
+UKR,Ukraine,2023,Unemployment,
+UKR,Ukraine,2024,GDP,190833835445.1
+UKR,Ukraine,2024,Inflation,6.50198464669254
+UKR,Ukraine,2024,Unemployment,
+UKR,Ukraine,2025,GDP,214233312784.397
+UKR,Ukraine,2025,Inflation,12.7303341026902
+UKR,Ukraine,2025,Unemployment,
+USA,United States,2020,GDP,21375281000000.0
+USA,United States,2020,Inflation,1.23358439630629
+USA,United States,2020,Unemployment,8.055
+USA,United States,2021,GDP,23725645000000.0
+USA,United States,2021,Inflation,4.69785886363742
+USA,United States,2021,Unemployment,5.349
+USA,United States,2022,GDP,26054614000000.0
+USA,United States,2022,Inflation,8.00279982052121
+USA,United States,2022,Unemployment,3.65
+USA,United States,2023,GDP,27811517000000.0
+USA,United States,2023,Inflation,4.11633838374487
+USA,United States,2023,Unemployment,3.638
+USA,United States,2024,GDP,29298013000000.0
+USA,United States,2024,Inflation,2.94952520485207
+USA,United States,2024,Unemployment,4.022
+USA,United States,2025,GDP,30769700000000.0
+USA,United States,2025,Inflation,
+USA,United States,2025,Unemployment,4.198
